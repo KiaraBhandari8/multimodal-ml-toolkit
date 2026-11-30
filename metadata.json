@@ -1,0 +1,6 @@
+{
+  "name": "Model Lab",
+  "description": "Model Lab — train a next-word model, a CSV text classifier, and a media analyzer directly in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
